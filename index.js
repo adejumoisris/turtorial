@@ -1,4 +1,6 @@
-leath = 6;
-bredth = 9;
-area = leath * bredth;
-console.log(area)
+var age = 18;
+if (age >= 18) {
+    console.log("You are an adult.");
+} else {
+    console.log("You are a minor.");
+}
